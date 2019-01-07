@@ -7,7 +7,7 @@
 ***
 
 ### Current state of application:
-![](https://raw.githubusercontent.com/MATF-RG18/RG20-mahjong/master/49128234_761030314295530_5420650276929404928_n.png)
+![](https://raw.githubusercontent.com/MATF-RG18/RG20-mahjong/master/screenshot01.png)
 ***
 
 ### Tasks that are to be implemented in the following period:
