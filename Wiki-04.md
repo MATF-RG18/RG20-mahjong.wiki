@@ -7,7 +7,7 @@
 
 ***
 
-### ### Tasks to be implemented next day(11.1.19.):
+### Tasks to be implemented next day(11.1.19.):
 
 * Fix tile texture
 * Start implementing animation
