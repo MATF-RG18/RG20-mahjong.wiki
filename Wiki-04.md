@@ -6,6 +6,11 @@
 * Known errors in tile selection have been fixed
 
 ***
+### Current state of application:
+
+![](https://raw.githubusercontent.com/MATF-RG18/RG20-mahjong/master/screenshot03.png)
+
+***
 
 ### Tasks to be implemented next day(11.1.19.):
 
